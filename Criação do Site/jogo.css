@@ -1,0 +1,41 @@
+header li {display:inline-block;
+width: 10%;}
+    
+    ul {padding: 10px;
+    font-weight: 400;
+    text-transform:uppercase;
+    font: 13px;}
+
+    header{ 
+        background-color: white;
+        position: sticky;
+        z-index: 99;
+        top: 0;
+        text-align: center;
+        background-color: purple;}
+
+#logosite {
+    width: 160px;
+    height: 160px;
+    
+}
+
+.oitobit{
+
+}
+
+#icones{
+    width: 40px;
+    height: 40px;  
+}
+
+#produtos{
+    display: grid;
+grid-template-columns: 1fr, 1fr, 1fr;
+
+}
+
+.item{
+    width: 200px;
+    display: inline-block;
+}
